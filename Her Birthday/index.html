@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+<title>A Surprise For My Love 💕</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+
+
+ 
+<div class="stars-bg" id="starsLayer"></div>
+ 
+<div class="nav-dots">
+  <div class="dot active" onclick="goPage(1)"></div>
+  <div class="dot" onclick="goPage(2)"></div>
+  <div class="dot" onclick="goPage(3)"></div>
+  <div class="dot" onclick="goPage(4)"></div>
+</div>
+ 
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-close">✕</div>
+  <img id="lightboxImg" src="" alt=""/>
+</div>
+ 
+
+
+
+<!-- ===== PAGE 1 — LOCK ===== -->
+<div class="page active" id="page1">
+  <p class="p1-top">✨ something special is waiting for you baby✨</p>
+  <div class="lock-card">
+    <span class="lock-emoji">🔐</span>
+    <h1 class="lock-title">A Secret Surprise</h1>
+    <p class="lock-sub">made with love, just for you</p>
+    <div class="field-group">
+      <label class="field-label">Your Sweet Name</label>
+      <input class="fancy-input" id="nameField" type="text" placeholder="Enter your name..." autocomplete="off"/>
+    </div>
+    <div class="field-group">
+      <label class="field-label">Your Date of Birth</label>
+      <input class="fancy-input dob-input-field" id="dobField" type="text" placeholder="DD / MM / YYYY" maxlength="10" autocomplete="off" inputmode="numeric"/>
+    </div>
+    <p class="err-msg" id="errMsg">❌ Check your details and try again 💕</p>
+    <button class="open-btn" onclick="tryUnlock()">✨ Open My Surprise ✨</button>
+    <p class="lock-hint">Hint: your birthday wishes 🎂</p>
+  </div>
+</div>
+ 
+
+
+
+
+
+<!-- ===== PAGE 2 — SURPRISE ===== -->
+<div class="page" id="page2">
+  <div class="p2-inner">
+    <div class="bday-badge">🎂 Happy Birthday sinchu🎂</div>
+    <div class="photo-wrap">
+      <div class="photo-ring-outer"></div>
+      <div class="photo-ring-inner"></div>
+      <!-- ⭐ PROFILE PHOTO — replace URL below -->
+      <div class="photo-circle" id="photoCircle">
+        <img src="./images/Sinchu.jpg" alt="My Love" onerror="this.parentElement.innerHTML='💖'"/>
+      </div>
+    </div>
+    <h1 class="main-heading">My <span>Love</span> 💕</h1>
+    <div class="age-tag" id="ageTag">✨ Turning 18 on June 25 ✨</div>
+    <div class="hearts-row">💗 💝 💖 💗 💝</div>
+    <div class="love-card">
+      <div class="quote-open">"</div>
+      <p class="love-text">   "I feel like the luckiest person in the world because I have you. You are my happiness, my peace, and my favorite person. 
+       Every moment with you is special, and you make my life better just by being in it." ❤️✨
+</p>
+      <div class="quote-close">"</div>
+    </div>
+    <div class="countdown-wrap">
+      <p class="cd-title">🎉 Time Until Your Birthday 🎉</p>
+      <div class="cd-grid">
+        <div class="cd-item"><span class="cd-num" id="cdDays">00</span><div class="cd-label">Days</div></div>
+        <div class="cd-item"><span class="cd-num" id="cdHours">00</span><div class="cd-label">Hours</div></div>
+        <div class="cd-item"><span class="cd-num" id="cdMins">00</span><div class="cd-label">Mins</div></div>
+        <div class="cd-item"><span class="cd-num" id="cdSecs">00</span><div class="cd-label">Secs</div></div>
+      </div>
+    </div>
+    <div class="proposal-wrap">
+      <span class="big-ring">💍</span>
+      <h2 class="proposal-heading">Will you be mine, forever?</h2>
+      <p class="proposal-body"> "Every day, I love you more and more. You make even simple moments feel special. 
+      I choose you today, tomorrow, and every day after that. You are the person I want to be with forever." 🌹</p>
+    </div>
+    <div class="hearts-row">🌹 💋 🌹 💋 🌹</div>
+    <div class="wish-wrap">
+      <div class="wish-title">🎂 Happy Birthday <span id="herNameWish">My Love</span> 🎂</div>
+      <p class="wish-text"> I hope this year brings you lots of happiness, laughter, and wonderful moments. 
+        You mean so much to me and hold a special place in my heart.
+         I love you more than all the stars in the sky. 🌟❤️✨</p>
+    </div>
+    <div class="hearts-row">💗 💝 💖 💗 💝</div>
+    <button class="next-btn" onclick="goPage(3)">See Our Memories 📸</button>
+  </div>
+</div>
+
+
+
+
+
+ 
+<!-- ===== PAGE 3 — MEMORIES (SET YOUR IMAGES & VIDEO HERE) ===== -->
+<div class="page" id="page3">
+  <div class="p3-inner">
+ 
+    <div class="p3-top">
+      <span class="section-badge">📸 Our Memories</span>
+      <h2 class="p3-heading">Our Beautiful Moments</h2>
+      <p class="p3-sub">every picture tells our story 💕</p>
+    </div>
+ 
+    <!-- ============================================
+         📷 PHOTO GRID (3 columns)
+         Replace each src="..." with your image URLs
+         ============================================ -->
+    <div class="photo-grid">
+ 
+      <div class="photo-item" onclick="openLightbox('YOUR_PHOTO_1_URL')">
+        <img src="./images/1.jpg" alt="memory 1" loading="lazy"/>
+      </div>
+ 
+      <div class="photo-item" onclick="openLightbox('YOUR_PHOTO_2_URL')">
+        <img src="./images/2.jpg" alt="memory 2" loading="lazy"/>
+      </div>
+ 
+      <div class="photo-item" onclick="openLightbox('YOUR_PHOTO_3_URL')">
+        <img src="./images/3.jpg" alt="memory 3" loading="lazy"/>
+      </div>
+ 
+      <div class="photo-item" onclick="openLightbox('YOUR_PHOTO_4_URL')">
+        <img src="./images/4.jpg" alt="memory 4" loading="lazy"/>
+      </div>
+ 
+      <div class="photo-item" onclick="openLightbox('YOUR_PHOTO_5_URL')">
+        <img src="./images/5.jpg" alt="memory 5" loading="lazy"/>
+      </div>
+ 
+      <div class="photo-item" onclick="openLightbox('YOUR_PHOTO_6_URL')">
+        <img src="./images/6.jpg" alt="memory 6" loading="lazy"/>
+      </div>
+ 
+    </div>
+    <!-- ============ END PHOTO GRID ============ -->
+ 
+
+
+    <!-- Optional: one full-width special photo -->
+    <div class="photo-full" onclick="openLightbox('YOUR_SPECIAL_PHOTO_URL')">
+      <img src="./images/ss.png" alt="our special moment" loading="lazy"/>
+    </div>
+ 
+    <div class="caption-card">
+      <span class="caption-icon">🌹</span>
+      <p class="caption-text">"Every photo with you is my favourite. Every moment with you is a blessing. I would relive every single one of them forever." 💕</p>
+    </div>
+ 
+
+    
+    <!-- ============================================
+         🎬 VIDEO — Replace src with your video URL
+         ============================================ -->
+    <p class="video-label">🎥 Our Special Video</p>
+    <div class="video-wrap">
+      <video
+        src="./images/sachi.mp4"
+        controls
+        playsinline
+        preload="metadata"
+        poster="YOUR_VIDEO_THUMBNAIL_URL_OR_REMOVE_THIS">
+      </video>
+    </div>
+    <!-- ============ END VIDEO ============ -->
+ 
+
+
+
+    <div class="caption-card">
+      <span class="caption-icon">💫</span>
+      <p class="caption-text">"Some moments are too beautiful for words. These are ours. And I will cherish every single one of them for the rest of my life." 🌸</p>
+    </div>
+ 
+    
+    <div style="text-align:center;">
+      <button class="next-btn" onclick="goPage(4)">The Final Surprise 💍</button>
+    </div>
+ 
+  </div>
+</div>
+ 
+
+
+
+
+
+<!-- ===== PAGE 4 — FINALE ===== -->
+<div class="page" id="page4">
+  <div class="p4-inner">
+    <span class="p4-rings">💍</span>
+    <h2 class="p4-title">Happy Birthday,<br><span id="herNameP4">My Love</span></h2>
+    <p class="p4-name-display" id="herNameP4sub">you are my everything</p>
+    <div class="p4-vow">
+      <p>Right now, as you read this, I want you to know that everything I have ever done for you comes from my heart.
+         Not because I had to, but because you are very special to me.</p>
+      <p>You came into my life and changed it in the most beautiful way. You brought happiness, peace, and meaning to my days.
+         Being with you makes every moment feel special.</p>
+      <p>On your birthday, I don't just wish you happiness—I want to be a reason for your smile. 
+        I promise to stand by your side through good times and difficult times. 
+        I will hold your hand, support you, and care for you always</p>
+        <p> You mean so much to me, and I want you to know that my love for you is true, deep, and forever. 🌹❤️</p>
+    </div>
+
+
+    <div class="big-hearts-row">💗 💍 💗</div>
+    <p style="color:rgba(255,182,193,.6);font-size:10px;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px;">We know you're feeling...</p>
+    <div class="p4-feelings">
+      <div class="feeling-card"><span class="feeling-icon">🥹</span><span class="feeling-text">Overwhelmed with love</span></div>
+      <div class="feeling-card"><span class="feeling-icon">😊</span><span class="feeling-text">So so happy</span></div>
+      <div class="feeling-card"><span class="feeling-icon">🤗</span><span class="feeling-text">Warm inside</span></div>
+      <div class="feeling-card"><span class="feeling-icon">💞</span><span class="feeling-text">Deeply loved</span></div>
+      <div class="feeling-card"><span class="feeling-icon">😭</span><span class="feeling-text">Happy tears</span></div>
+      <div class="feeling-card"><span class="feeling-icon">🌸</span><span class="feeling-text">Like a princess</span></div>
+    </div>
+    <div class="final-wish">
+      <h3>🎂 Your Birthday Wish</h3>
+      <p>May all your wishes come true today. I hope this year brings you lots of happiness, love, laughter, and beautiful memories.
+         You deserve all the good things in life because you are truly special.</p>
+         <p>I will always do my best to make you smile, support you, and be there for you. Wishing you a wonderful year ahead
+   filled with joy and success. 🌍💕❤️</p>
+    </div>
+    <div style="font-size:20px;letter-spacing:8px;margin:24px 0;">🌹 💋 🌹 💋 🌹</div>
+    <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,182,193,.15);border-radius:18px;padding:24px 18px;margin-bottom:24px;">
+      <p style="color:#ff9ec4;font-size:22px;letter-spacing:1px;margin-bottom:10px;">I love you.</p>
+      <p style="color:#c9a8c0;font-size:14px;line-height:2;">Not only today, and not only on your birthday. Every day, when you wake up,
+         remember that there is someone who loves you deeply and thinks about you all the time. <br>
+    You are often the first person on my mind when I wake up, and thinking about you always brings a smile to my face. <br>
+That person is me. Today, tomorrow, and always. 💍❤️</p>
+    </div>
+    <p class="sig">made with ∞ love · only for you · always &amp; forever 💫</p>
+  </div>
+</div>
+ 
+<script  src="script.js"></script>
+</body>
+</html>
